@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday 🎂</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Floating petals -->
+  <div class="petals-container" id="petals"></div>
+
+  <!-- Confetti -->
+  <div class="confetti-container" id="confetti"></div>
+
+  <!-- Floating hearts -->
+  <div class="hearts-container" id="hearts"></div>
+
+  <main class="page">
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-deco top-left"></div>
+      <div class="hero-deco top-right"></div>
+
+      <div class="hero-inner">
+        <p class="subtitle-pre">✦ Sebuah Kejutan Istimewa Untuk ✦</p>
+        <h1 class="main-title" id="mainTitle" contenteditable="true" spellcheck="false"> Cheila Zefanya Ariwibowo</h1>
+
+
+        <div class="divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon">🌸</span>
+          <span class="divider-line"></span>
+        </div>
+
+        <div class="cake-wrap" id="cakeWrap">
+          <div class="candle-row">
+            <div class="candle"><div class="flame"></div></div>
+            <div class="candle"><div class="flame"></div></div>
+            <div class="candle"><div class="flame"></div></div>
+          </div>
+          <div class="cake-body">
+            <div class="cake-top"></div>
+            <div class="cake-mid"></div>
+            <div class="cake-base"></div>
+          </div>
+          <p class="cake-hint">Coba Klik Kue nya</p>
+        </div>
+      </div>
+
+      <div class="hero-deco bot-left"></div>
+      <div class="hero-deco bot-right"></div>
+    </section>
+
+
+
+    <!-- Message Section -->
+    <section class="message-section">
+      <div class="msg-decoration left">❝</div>
+      <div class="msg-inner">
+        <div class="section-label">✦ Dari Hatiku ✦</div>
+        <h2 class="section-title">Pesan Spesial</h2>
+        <div
+          class="message-area"
+          id="msgArea"
+          contenteditable="true"
+          spellcheck="false"
+        >Selamat ulang tahun, Sayangku Cintakuu. Semoga di hari istimewamu ini, hidupmu selalu dipenuhi kebahagiaan,dan kesehatan.Inget udah semakin tambah umur jadi lebih dewasa tapi tetep jadi bocilku yahh.Semoga tambah sayangg teross sama aku cintakuu dan sama aku teross(maksa banyak). Pokoknya sehat sehat teross mam nya dijaga jangan telat mam trosss. Loveeeuu Sayangkuu 💕</div>
+      </div>
+      <div class="msg-decoration right">❞</div>
+    </section>
+
+    <!-- Music + Action Buttons -->
+    <section class="action-section">
+      <button class="btn-music" id="btnMusic" onclick="toggleMusic()">
+        <span class="btn-music-icon" id="musicIcon"></span>
+        <span id="musicLabel">Dengerin sayangku</span>
+      </button>
+
+      <div class="cta-row">
+        <button class="btn-celebrate" onclick="celebrate()"> Coba di klik</button>
+        <button class="btn-preview" onclick="openPreview()"> Lihat ini dong</button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Dibuat dengan <span class="heart-icon">♥</span> khusus untuk cintaku</p>
+    </footer>
+  </main>
+
+  <!-- Preview Modal -->
+  <div class="modal-overlay" id="modalOverlay" onclick="if(event.target===this)closePreview()">
+    <div class="modal-card" id="modalCard">
+      <button class="modal-close" onclick="closePreview()">×</button>
+
+      <div class="modal-header">
+        <p class="modal-pre">✦ Selamat Ulang Tahun ✦</p>
+        <h2 class="modal-name" id="modalName">Nama Kamu</h2>
+        <div class="modal-cake">🎂</div>
+      </div>
+
+      <div class="modal-photos" id="modalPhotos">
+        <img src="foto1.jpeg" alt="Foto 1">
+        <img src="foto2.jpeg" alt="Foto 2">
+        <img src="foto3.jpeg" alt="Foto 3">
+        <img src="foto4.jpeg" alt="Foto 4">
+        <img src="foto7.jpeg" alt="Foto 5">
+        <img src="foto6.jpeg" alt="Foto 6">
+      </div>
+
+      <div class="modal-message" id="modalMessage"></div>
+
+      <div class="modal-footer">
+        <p>Dengan segenap cinta ❤️</p>
+      </div>
+    </div>
+  </div>
+
+
+
+  <script src="app.js"></script>
+</body>
+</html>
